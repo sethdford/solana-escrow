@@ -17,18 +17,18 @@
   "license": "ISC",
   "devDependencies": {
     "@types/bs58": "^4.0.1",
-    "@typescript-eslint/eslint-plugin": "^4.31.2",
-    "@typescript-eslint/parser": "^4.31.2",
-    "eslint": "^7.32.0",
+    "@typescript-eslint/eslint-plugin": "^8.61.1",
+    "@typescript-eslint/parser": "^8.61.1",
+    "eslint": "^10.5.0",
     "eslint-config-prettier": "^8.3.0",
     "eslint-plugin-prettier": "^4.0.0",
-    "eslint-plugin-unused-imports": "^1.1.5",
+    "eslint-plugin-unused-imports": "^4.4.1",
     "prettier": "^2.4.1",
     "typescript": "^4.4.3"
   },
   "dependencies": {
     "@solana/spl-token": "^0.1.8",
-    "@solana/web3.js": "^1.29.1",
+    "@solana/web3.js": "^1.98.4",
     "bn.js": "^5.2.0"
   }
 }
